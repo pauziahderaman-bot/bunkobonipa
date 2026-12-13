@@ -1,0 +1,6 @@
+build/
+Payload/
+*.ipa
+Bunkobon.xcodeproj/
+Support/
+.DS_Store
